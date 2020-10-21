@@ -1,2 +1,2 @@
 # Asignatura: introducción a la programación
-Gabriel Reyes
+## Gabriel Reyes
