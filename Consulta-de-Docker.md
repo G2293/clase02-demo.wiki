@@ -1,1 +1,1 @@
-Welcome to the clase02-demo wiki!
+Asignatura: introducción a la programación
